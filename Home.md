@@ -13,7 +13,9 @@ In addition to the code from github - you will need the following folder structu
 
 Files:
 
-/data................
-.........
+/data/06262015_isoprene_calibration.csv
+/data/06262015_isoprene_measurements.csv
+/data/2014_all_but_photosynthesis_master.csv
+/data/2013_2014_photosynthesis_master.csv
 
-etc.
+We don't have a folder structure for outputs yet.
